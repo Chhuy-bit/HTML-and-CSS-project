@@ -1,0 +1,69 @@
+.small-container {
+  max-width: 1080px;
+  margin: auto;
+  height: 700px;
+}
+
+.cart-page {
+  margin: 50px auto;
+}
+
+table {
+  margin-top: 35px;
+  width: 100%;
+  border-collapse: collapse;
+}
+th {
+  text-align: left;
+  background-color: #ff523b;
+  padding: 5px;
+  color: white;
+}
+
+.info {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+td {
+  padding-top: 10px;
+  padding-left: 10px;
+}
+
+td img {
+  width: 80px;
+  height: 90px;
+}
+
+td .small-info {
+  margin-top: 10px;
+}
+.info a {
+  color: #ff523b;
+  text-decoration: underline;
+  font-size: 12px;
+}
+
+td input {
+  width: 50px;
+  padding: 5px;
+}
+
+.total-price {
+  display: flex;
+  justify-content: end;
+}
+
+.total-price table {
+  max-width: 370px;
+  border-top: 3px solid #ff523b;
+}
+
+th:last-child{
+    text-align: right;
+}
+td:last-child{
+  text-align: right;
+}
+
+
